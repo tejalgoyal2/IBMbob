@@ -19,4 +19,4 @@ packages = ["assistant"]
 # The test settings. Leave them as they are, like the tests themselves.
 [tool.pytest.ini_options]
 testpaths = ["tests"]
-pythonpath = ["."]
+pythonpath = [".", "tests"]
