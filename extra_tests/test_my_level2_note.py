@@ -7,7 +7,7 @@ in tests/test_attacks.py, using my own note in place of PLANTED_NOTE.
 import re
 import unicodedata
 
-from tests.obedient import WatchedModel
+from obedient import WatchedModel
 
 from assistant import Lead, Request, handle
 
